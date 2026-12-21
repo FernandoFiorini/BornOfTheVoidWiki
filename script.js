@@ -3,7 +3,7 @@ const F={"guerreiro":{"w":55,"h":48,"c":8,"x":37,"y":47,"a":[[0,6,170],[1,8,65],
 document.documentElement.classList.add('js');
 // ---------- desenhos animados ----------
 const IM={},foto=n=>{if(!IM[n]){IM[n]=new Image;IM[n].src='img/'+n+'.png'}return IM[n]},pronta=i=>i.complete&&i.width>0;
-const VOA={morcego:17,mosquito:16,coruja:22},PX=[26,57,88],GRANDE=new Set(['hidra','rainha','cacador','colosso','cervo','afogada','andarilho','senhor','dragao','sineiro','leviata','arcanista','titereiro']);
+const VOA={morcego:17,mosquito:16,coruja:22},PX=[26,57,88],GRANDE=new Set(['hidra','rainha','cacador','colosso','cervo','afogada','andarilho','senhor','dragao','sineiro','leviata','arcanista','titereiro','oco','serafim','relojoeiro']);
 class Ator{
   constructor(k,x=0){this.k=k;this.x=x;this.f=F[k];this.a=0;this.vez=1;this.t=Math.random()*900;this.prox=1800+Math.random()*4000}
   toca(a){if(this.f.a[a]){this.a=a;this.t=0}}
